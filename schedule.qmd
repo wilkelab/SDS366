@@ -129,6 +129,35 @@ format: html
 - [Slides](slides/working-with-models.qmd)  
 - [Worksheet](worksheets/working-with-models.qmd)
 
+### 18. Oct 26, 2026—Visualizing uncertainty
+
+<p class="nospace">Materials:</p>
+
+- [Slides](slides/visualizing-uncertainty.qmd)  
+- [Worksheet](worksheets/visualizing-uncertainty.qmd)
+
+### 19. Oct 28, 2026—Dimension reduction 1
+
+<p class="nospace">Materials:</p>
+
+- [Slides](slides/dimension-reduction-1.qmd)  
+- [Worksheet](worksheets/dimension-reduction-1.qmd)
+
+### 20. Nov 2, 2026—Dimension reduction 2
+
+<p class="nospace">Materials:</p>
+
+- [Slides](slides/dimension-reduction-2.qmd)  
+- [Worksheet](worksheets/dimension-reduction-2.qmd)
+
+### 21. Nov 4, 2026—Clustering
+
+<p class="nospace">Materials:</p>
+
+- [Slides](slides/clustering.qmd)  
+- [Worksheet](worksheets/clustering.qmd)
+
+
 ## Assignment due dates
 
 All assignments (homeworks, projects, peer grading) are due on Thursdays by 11:59pm Central time.
